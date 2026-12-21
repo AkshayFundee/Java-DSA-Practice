@@ -1,3 +1,10 @@
+/*217. Contains Duplicate
+Example 1:
+Input: nums = [1,2,3,1]
+Output: true
+Explanation:
+The element 1 occurs at the indices 0 and 3.*/
+
 class Solution {
     public boolean containsDuplicate(int[] nums) {
 		
